@@ -2,11 +2,12 @@ using UnityEngine;
 
 namespace JustRun
 {
-    /// <summary>Walks and jumps the player around using a <see cref="CharacterController"/>.</summary>
+    /// <summary>Walks, sprints and jumps the player around using a <see cref="CharacterController"/>.</summary>
     public class Movement : MonoBehaviour
     {
         [SerializeField] private CharacterController controller;
         [SerializeField] private float walkSpeed = 12f;
+        [SerializeField] private float sprintSpeed = 18f;
         [SerializeField] private float gravity = -9.81f;
         [SerializeField] private float jumpHeight = 1f;
 
@@ -32,10 +33,11 @@ namespace JustRun
 
             float x = Input.GetAxis("Horizontal");
             float z = Input.GetAxis("Vertical");
+            float speed = Input.GetButton("Sprint") ? sprintSpeed : walkSpeed;
 
             // Move relative to the direction the player is facing.
             Vector3 move = transform.right * x + transform.forward * z;
-            controller.Move(move * walkSpeed * Time.deltaTime);
+            controller.Move(move * speed * Time.deltaTime);
 
             if (Input.GetButton("Jump") && grounded)
             {
