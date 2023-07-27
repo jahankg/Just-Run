@@ -4,5 +4,8 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_Project/Scenes/Parkour.unity
+    guid: 2d09e92e7a59c944c92cfb515c245533
   m_configObjects: {}
