@@ -3,6 +3,7 @@ using UnityEngine;
 namespace JustRun
 {
     /// <summary>Walks, sprints and jumps the player around using a <see cref="CharacterController"/>.</summary>
+    [RequireComponent(typeof(CharacterController))]
     public class Movement : MonoBehaviour
     {
         [SerializeField] private CharacterController controller;
