@@ -4,7 +4,7 @@ namespace JustRun
 {
     /// <summary>
     /// First-person camera look. Pitch is applied to this transform (the camera),
-    /// yaw to <see cref="playerBody"/>.
+    /// yaw to <see cref="playerBody"/>. Escape releases the cursor, a click grabs it again.
     /// </summary>
     public class MouseLook : MonoBehaviour
     {
@@ -32,6 +32,21 @@ namespace JustRun
 
         private void Update()
         {
+            if (Input.GetKeyDown(KeyCode.Escape))
+            {
+                Cursor.lockState = CursorLockMode.None;
+            }
+
+            if (Cursor.lockState != CursorLockMode.Locked)
+            {
+                if (Input.GetMouseButtonDown(0))
+                {
+                    Cursor.lockState = CursorLockMode.Locked;
+                }
+
+                return;
+            }
+
             // Mouse axes already report per-frame deltas, so they are not scaled by Time.deltaTime.
             float mouseX = Input.GetAxis("Mouse X") * mouseSensitivity;
             float mouseY = Input.GetAxis("Mouse Y") * mouseSensitivity;
