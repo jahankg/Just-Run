@@ -135,6 +135,7 @@ GameObject:
   - component: {fileID: 773763283}
   - component: {fileID: 773763282}
   - component: {fileID: 773763281}
+  - component: {fileID: 773763290}
   m_Layer: 0
   m_Name: Camera
   m_TagString: Untagged
@@ -171,6 +172,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mouseSensitivity: 5
   playerBody: {fileID: 1432857526}
+--- !u!114 &773763290
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 773763279}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fca8053f47a75dd4eb9c197d57ec46b0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  projectilePrefab: {fileID: 4100000000000001, guid: c47b1e9d0a5f4f63a1d8e2b6573c9f10, type: 3}
+  projectileForce: 25
+  spawnDistance: 2
 --- !u!81 &773763282
 AudioListener:
   m_ObjectHideFlags: 0
