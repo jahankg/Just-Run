@@ -187,6 +187,7 @@ MonoBehaviour:
   projectilePrefab: {fileID: 4100000000000001, guid: c47b1e9d0a5f4f63a1d8e2b6573c9f10, type: 3}
   projectileForce: 25
   spawnDistance: 2
+  cooldown: 0.25
 --- !u!81 &773763282
 AudioListener:
   m_ObjectHideFlags: 0
