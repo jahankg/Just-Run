@@ -1,8 +1,14 @@
-# Just Run
+<div align="center">
 
-A first-person parkour prototype built with Unity 2021.3 LTS.
+![Just Run](docs/images/banner.png)
+
+**A first-person parkour prototype built in Unity.**
+
+</div>
 
 ## Controls
+
+![Controls](docs/images/controls.png)
 
 | Input | Action |
 | --- | --- |
@@ -19,3 +25,13 @@ A first-person parkour prototype built with Unity 2021.3 LTS.
 1. Install Unity 2021.3.28f1 (or a newer 2021.3 LTS) through Unity Hub.
 2. Add the cloned folder as a project in Unity Hub and open it.
 3. Open `Assets/_Project/Scenes/Parkour.unity` and press Play.
+
+## Scripts
+
+![Script overview](docs/images/script-overview.png)
+
+## Prototype materials
+
+The test level uses the free Gridbox prototype materials so blockouts stay readable.
+
+![Prototype materials](docs/images/prototype-materials.png)
