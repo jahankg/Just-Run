@@ -1,0 +1,30 @@
+using UnityEngine;
+
+namespace JustRun
+{
+    public class ShootProjectile : MonoBehaviour
+    {
+
+        public GameObject prefabProjectile;
+        private GameObject launchedProjectile;
+
+        //Projectile force is the force at which the projectile will be launched
+        public float projectileForce;
+
+        
+
+        void Update()
+        {
+
+            //If right click is pressed down, launch a projectile. 
+            //We then add a force to the projectile 
+            //this script is added to the camera so that the projectile goes in the direction your camera is facing.
+            if (Input.GetMouseButtonDown(1))
+            {
+                launchedProjectile = Instantiate(prefabProjectile,transform.position + (transform.forward*3), Quaternion.identity);
+                launchedProjectile.GetComponent<Rigidbody>().AddForce(transform.forward * projectileForce,ForceMode.Impulse);
+            }
+        
+        }
+    }
+}
